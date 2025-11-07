@@ -1,0 +1,30 @@
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.AssemblyReference.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.AssemblyInfoInputs.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.AssemblyInfo.cs
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.CoreCompileInputs.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.deps.json
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Data.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Data.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.CopyComplete
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\refint\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\ref\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.deps.json
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Core.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Data.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\bin\Debug\net8.0\DemirhanGroup.Data.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.AssemblyReference.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.AssemblyInfoInputs.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.AssemblyInfo.cs
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.CoreCompileInputs.cache
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.csproj.CopyComplete
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\refint\DemirhanGroup.Core.dll
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\DemirhanGroup.Core.pdb
+C:\Users\emire\OneDrive\Masaüstü\demirhan group cursor\demirhan group\DemirhanGroup.Core\obj\Debug\net8.0\ref\DemirhanGroup.Core.dll
